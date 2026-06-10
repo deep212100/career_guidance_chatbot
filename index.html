@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Career Guidance Bot</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="chat-container">
+    <div class="header">
+        🎓 Career Guidance Bot
+    </div>
+
+    <div id="chat-box">
+        <div class="bot">
+            👋 Welcome! Ask me about careers, skills, internships and certifications.
+        </div>
+    </div>
+
+    <div class="buttons">
+        <button onclick="sendMessage('career')">Career</button>
+        <button onclick="sendMessage('skills')">Skills</button>
+        <button onclick="sendMessage('roadmap')">Roadmap</button>
+        <button onclick="sendMessage('internship')">Internship</button>
+        <button onclick="sendMessage('certification')">Certification</button>
+        <button onclick="sendMessage('education')">Education</button>
+    </div>
+
+    <input type="text" id="userInput" placeholder="Type here...">
+    <button onclick="userQuery()">Send</button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
